@@ -9,6 +9,10 @@ const nextConfig = {
       },
     ],
   },
+  // Nov 30 2026: student sale links in Kintsugi emails show kintsugiclass.com/students (query kept), like sashikomastery.com.
+  async redirects() {
+    return [{ source: '/students', destination: 'https://www.gentlepainting.com/students', permanent: false }]
+  },
   async headers() {
     return [
       {
